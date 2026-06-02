@@ -20,9 +20,13 @@ import { vertexAI } from '@genkit-ai/vertexai';
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  // ...
-  projectId: 'REPLACE_WITH_YOUR_PROJECT_ID',
-  // ...
+  apiKey: 'AIzaSyB3xOnedubAP_KBaHEQZWzJpglzwFnqxKE',
+  authDomain: 'compass-codelab-7e325.firebaseapp.com',
+  projectId: 'compass-codelab-7e325',
+  storageBucket: 'compass-codelab-7e325.firebasestorage.app',
+  messagingSenderId: '525994377666',
+  appId: '1:525994377666:web:d5c3f5786897fe09ded65b',
+  measurementId: 'G-72DQHM0JD5',
 };
 
 export const getProjectId = () => firebaseConfig.projectId;
